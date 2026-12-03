@@ -282,16 +282,27 @@
           <div class="project__inner">
             <div class="project__content">
               <div class="project__text">
-                <p class="project__context label">Curso AWS · DIO</p>
+                <p class="project__context label">Curso Agentes de IA em Campo (AWS) · DIO</p>
                 <ul>
-                  <li>State machine que encadeia vários prompts a modelos de linguagem</li>
-                  <li>Controle de estado em loops iterativos com JSONata</li>
-                  <li>Orquestração de chamadas sequenciais a LLMs na nuvem</li>
+                  <li>State machine que envia uma sequência de prompts ao Bedrock, cada um com a conversa anterior, para que uma resposta construa sobre a outra</li>
+                  <li>Estado do laço em variáveis de workflow (Assign) e expressões JSONata</li>
+                  <li>Validação da entrada e novas tentativas com espera crescente quando o Bedrock limita ou fica indisponível</li>
                 </ul>
-                <ul class="tags"><li>AWS Step Functions</li><li>Amazon Bedrock</li><li>JSONata</li></ul>
-                <div class="project__links"><a class="arrow-link" href="https://github.com/guimri" target="_blank" rel="noopener">código</a></div>
+                <ul class="tags"><li>AWS Step Functions</li><li>Amazon Bedrock</li><li>JSONata</li><li>Node.js</li><li>GitHub Actions</li></ul>
+                <div class="project__links"><a class="arrow-link" href="https://github.com/guimri/bedrock-prompt-chaining-stepfunctions" target="_blank" rel="noopener">código</a></div>
               </div>
-              <div class="project__aside"><figure class="project__media" data-media></figure></div>
+              <div class="project__aside">
+                <figure class="project__media" data-media></figure>
+                <div class="qa-box">
+                  <h4 class="label">Como foi testado</h4>
+                  <ul>
+                    <li>Simulador de Step Functions que executa a state machine localmente, com o Bedrock simulado</li>
+                    <li>13 testes (node:test): encadeamento, ordem das respostas, entradas inválidas e novas tentativas</li>
+                    <li>O teste de encadeamento pegou um defeito da primeira versão, que enviava cada prompt sem a conversa anterior</li>
+                    <li>Suíte rodando no GitHub Actions a cada push</li>
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -311,14 +322,25 @@
               <div class="project__text">
                 <p class="project__context label">Bootcamp Nublify × DIO</p>
                 <ul>
-                  <li>API REST em Spring Boot que extrai texto de imagens de documentos via OCR</li>
-                  <li>Processamento automatizado de documentos com serviços AWS</li>
-                  <li>Projeto versionado e documentado</li>
+                  <li>API REST em Spring Boot que recebe imagem ou PDF de um documento e devolve o texto extraído pelo Amazon Textract, linha por linha</li>
+                  <li>Arquivo validado pela assinatura dos bytes antes de chamar a AWS: formato inválido não gera custo</li>
+                  <li>Erros padronizados em Problem Details (400, 413, 422, 502, 503), sem expor detalhes internos da AWS</li>
                 </ul>
-                <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Amazon Textract</li><li>AWS</li></ul>
-                <div class="project__links"><a class="arrow-link" href="https://github.com/guimri" target="_blank" rel="noopener">código</a></div>
+                <ul class="tags"><li>Java 21</li><li>Spring Boot 4</li><li>Amazon Textract</li><li>AWS SDK</li><li>JUnit 5</li><li>Mockito</li><li>GitHub Actions</li></ul>
+                <div class="project__links"><a class="arrow-link" href="https://github.com/guimri/aws-textract-springboot" target="_blank" rel="noopener">código</a></div>
               </div>
-              <div class="project__aside"><figure class="project__media" data-media></figure></div>
+              <div class="project__aside">
+                <figure class="project__media" data-media></figure>
+                <div class="qa-box">
+                  <h4 class="label">Como foi testado</h4>
+                  <ul>
+                    <li>22 testes (JUnit 5, Mockito, MockMvc) que não precisam de conta na AWS: só o cliente do Textract é simulado</li>
+                    <li>Cada status de erro coberto, inclusive que ARNs e usuários IAM não aparecem na resposta</li>
+                    <li>Texto disfarçado de JPEG é recusado antes de chegar à AWS</li>
+                    <li>Suíte rodando no GitHub Actions a cada push</li>
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
         </div>
