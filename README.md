@@ -1,6 +1,6 @@
 # Portfólio · Guilherme Mendes Ribeiro
 
-Portfólio pessoal de QA e desenvolvimento Java: **https://guimri.github.io**
+Portfólio pessoal: **https://guimri.github.io**
 
 Site estático feito à mão, sem framework, build ou bibliotecas: HTML, CSS, JavaScript e um shader GLSL
 (objeto de vidro renderizado em WebGL por raymarching).
