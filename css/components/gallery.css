@@ -83,6 +83,45 @@ html.js .project.is-open .project__body { grid-template-rows: 1fr; }
 .tags li { font: 12px var(--font-mono); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; color: var(--muted); }
 .project__links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
 
+/* rótulo "Repositório no GitHub" acima dos links */
+.project__repo { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; }
+.project__repo svg { width: 14px; height: 14px; fill: currentColor; flex: none; }
+
+/* links para os repositórios: um único brilho verde atravessa todos os links
+   do projeto, passando de um para o outro. O gradiente fica no contêiner,
+   recortado pelo texto dos links e das setas. */
+.project__links {
+  width: fit-content; max-width: 100%;
+  background: linear-gradient(100deg,
+      var(--ink) 0 44%,
+      color-mix(in srgb, var(--accent) 65%, var(--ink)) 47.5%,
+      var(--accent) 50%,
+      color-mix(in srgb, var(--accent) 65%, var(--ink)) 52.5%,
+      var(--ink) 56% 100%) 80% 0 / 400% 100% no-repeat;
+  -webkit-background-clip: text; background-clip: text;
+}
+.project__links .arrow-link,
+.project__links .arrow-link::before { color: transparent; transform: none; }
+/* hover/foco: halo verde no link. O link herda o gradiente e o recorta no
+   próprio texto, para o drop-shadow ter o que contornar (text-shadow pintaria
+   por cima do gradiente) */
+.project__links .arrow-link:hover,
+.project__links .arrow-link:focus-visible {
+  background: inherit;
+  -webkit-background-clip: text; background-clip: text;
+  filter: drop-shadow(0 0 3px color-mix(in srgb, var(--accent) 45%, transparent))
+          drop-shadow(0 0 9px color-mix(in srgb, var(--accent) 25%, transparent));
+}
+/* a faixa leva ~3,4s para atravessar os links e volta a passar 2s depois
+   (de 77% a 23% ela vai de fora, à esquerda, até fora, à direita) */
+@media (prefers-reduced-motion: no-preference) {
+  .project__links { animation: link-shine 5.4s linear infinite; }
+}
+@keyframes link-shine {
+  0% { background-position: 77% 0; }
+  63%, 100% { background-position: 23% 0; }
+}
+
 .qa-box { border: 1px solid var(--line); padding: 18px 20px; }
 .qa-box h4 { margin: 0 0 12px; }
 .qa-box ul { list-style: none; padding: 0; margin: 0; }
