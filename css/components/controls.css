@@ -1,0 +1,26 @@
+/* =========================================================
+   controls.css · seletor de tema e de tipografia
+   Marcação: .controls > .controls__group > button.toggle[aria-pressed]
+   ========================================================= */
+.controls { display: flex; align-items: center; gap: 18px; font: 400 12px var(--font-mono); text-transform: uppercase; letter-spacing: .06em; }
+.controls__group { display: flex; gap: 12px; }
+.controls__sep { width: 1px; height: 14px; background: var(--line); }
+
+.toggle {
+  display: inline-flex; align-items: center; gap: 7px;
+  color: var(--muted); transition: color var(--t-fast);
+  min-height: 32px;               /* área de toque confortável */
+}
+.toggle::before {
+  content: ""; width: 9px; height: 9px; border: 1px solid currentColor;
+  transition: background-color var(--t-fast) var(--ease), border-color var(--t-fast);
+}
+.toggle:hover { color: var(--ink); }
+.toggle[aria-pressed="true"] { color: var(--ink); }
+.toggle[aria-pressed="true"]::before { background: var(--accent); border-color: var(--accent); }
+
+@media (max-width: 520px) {
+  .controls { gap: 10px; }
+  .controls__group { gap: 8px; }
+  .toggle .long { display: none; }
+}

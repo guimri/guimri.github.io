@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guilherme Mendes Ribeiro · QA & Desenvolvedor Java</title>
+<meta name="description" content="Portfólio de Guilherme Mendes Ribeiro: Analista de Testes (QA) e desenvolvedor Java/React. Projetos full stack, automação com Cypress, APIs REST e IA na nuvem.">
+<meta property="og:title" content="Guilherme Mendes Ribeiro · QA & Desenvolvedor Java">
+<meta property="og:description" content="QA que também escreve o código que testa. Projetos full stack, Cypress, APIs REST e IA.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="js/boot.js"></script>
+
+<link rel="stylesheet" href="css/fonts.css">
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components/controls.css">
+<link rel="stylesheet" href="css/components/cursor.css">
+<link rel="stylesheet" href="css/components/glass.css">
+<link rel="stylesheet" href="css/components/marquee.css">
+<link rel="stylesheet" href="css/components/reveal.css">
+<link rel="stylesheet" href="css/components/spec.css">
+<link rel="stylesheet" href="css/components/gallery.css">
+
+<script src="js/core.js" defer></script>
+<script src="js/modules/theme.js" defer></script>
+<script src="js/modules/typeface.js" defer></script>
+<script src="js/modules/glass.js" defer></script>
+<script src="js/modules/cursor.js" defer></script>
+<script src="js/modules/reveal.js" defer></script>
+<script src="js/modules/marquee.js" defer></script>
+<script src="js/modules/gallery.js" defer></script>
+<script src="js/modules/clock.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Objeto de vidro em WebGL; cada seção diz onde ele fica (data-glass="x y escala opacidade") -->
+<canvas class="glass-canvas" data-glass-canvas aria-hidden="true"></canvas>
+
+<header class="topbar">
+  <a class="brand" href="#topo"><span class="dot" aria-hidden="true"></span>guimri</a>
+  <nav aria-label="Seções">
+    <ul class="topnav">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#experiencia">Experiência</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+  <div class="controls">
+    <div class="controls__group" role="group" aria-label="Tema">
+      <button class="toggle" type="button" data-theme-set="light" aria-pressed="false">Claro</button>
+      <button class="toggle" type="button" data-theme-set="dark" aria-pressed="false">Escuro</button>
+    </div>
+    <span class="controls__sep" aria-hidden="true"></span>
+    <div class="controls__group" role="group" aria-label="Tipografia">
+      <button class="toggle" type="button" data-type-toggle aria-pressed="false">Mono<span class="long">espaçada</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="topo" data-glass="0.875 0.40 0.9 1" data-glass-m="0.80 0.19 0.6 1" aria-label="Apresentação">
+    <div class="hero__frame" aria-hidden="true"></div>
+
+    <svg class="hero__badge badge" viewBox="0 0 120 120" aria-hidden="true">
+      <defs><path id="badge-circle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+      <g class="badge__ring">
+        <text textLength="286" lengthAdjust="spacing"><textPath href="#badge-circle" textLength="286" lengthAdjust="spacing">all tests passing ✓ all tests passing ✓</textPath></text>
+      </g>
+      <circle class="badge__core" cx="60" cy="60" r="9"/>
+    </svg>
+
+    <h1 class="hero__name" data-reveal-stagger>
+      <span>Guilherme</span>
+      <span class="outline">Mendes</span>
+      <span class="indent">Ribeiro<span class="accent">.</span></span>
+    </h1>
+
+    <div class="hero__bottom" data-reveal="fade">
+      <div class="hero__meta label">
+        <span>Portfólio · 2026</span>
+        <span>Brasil · <time data-clock>--:--</time> (UTC−3)</span>
+        <span><span class="dot" aria-hidden="true"></span> Aberto a oportunidades</span>
+      </div>
+      <div>
+        <p class="hero__intro">Analista de testes e desenvolvedor Java. <em>QA que produz o código que testa.</em></p>
+        <div class="hero__links">
+          <a class="arrow-link" href="#projetos">ver projetos</a>
+          <a class="arrow-link" href="CV_GuilhermeMendesRibeiro.pdf" download>currículo (pdf)</a>
+          <a class="arrow-link" href="https://github.com/guimri" target="_blank" rel="noopener">github</a>
+          <a class="arrow-link" href="https://linkedin.com/in/guimri" target="_blank" rel="noopener">linkedin</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" data-marquee data-speed="60" aria-hidden="true">
+    <div class="marquee__track">
+      <div class="marquee__group">
+        <span>Quality Assurance</span><span class="sep">✦</span>
+        <span class="outline">Java</span><span class="sep">✦</span>
+        <span>Spring Boot</span><span class="sep">✦</span>
+        <span class="outline">React</span><span class="sep">✦</span>
+        <span>Cypress</span><span class="sep">✦</span>
+        <span class="outline">APIs REST</span><span class="sep">✦</span>
+        <span>IA generativa</span><span class="sep">✦</span>
+        <span class="outline">PostgreSQL</span><span class="sep">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section class="section" id="sobre" data-glass="0.93 0.30 0.55 0.85" data-glass-m="1.02 0.10 0.6 0.55" aria-labelledby="t-sobre">
+    <div class="section__head" data-reveal>
+      <span class="label">(01)</span>
+      <h2 class="section__title" id="t-sobre">Sobre</h2>
+    </div>
+
+    <div class="about">
+      <p class="about__statement" data-reveal>
+        Venho da pesquisa científica, onde o trabalho era desconfiar do resultado até ele se provar.
+        <span class="muted">Hoje aplico o mesmo método ao software.</span>
+      </p>
+
+      <div class="about__text" data-reveal>
+        <p>Sou bacharel em Ciências Biológicas pelo Mackenzie e mestre em Ciências pela USP. Curso Análise e Desenvolvimento de Sistemas na FATEC Mogi das Cruzes e atuei como estagiário de QA, participando do ciclo do software da análise de requisitos à validação das entregas.</p>
+        <p>Gosto de ficar entre os dois lados: entender o requisito, construir a funcionalidade e provar, com testes manuais e automatizados, que ela faz o que promete. Hoje estou aprofundando automação de testes e aplicações de Inteligência Artificial.</p>
+      </div>
+
+      <ul class="facts about__facts" data-reveal-stagger>
+        <li><b>QA em ambiente ágil</b><span>funcional · exploratório · API</span></li>
+        <li><b>Full stack Java + React</b><span>Spring · JWT · Postgres · TS</span></li>
+        <li><b>Automação e IA</b><span>Cypress · Gemini · Bedrock</span></li>
+        <li><b>Inglês avançado</b><span>EF SET C1 · TOEIC 805</span></li>
+      </ul>
+
+      <div class="spec about__spec" aria-label="Resumo do perfil em formato de teste automatizado">
+        <div class="spec__bar"><span>perfil.cy.ts</span><span>cypress run</span></div>
+        <ul class="spec__lines" data-reveal-stagger>
+          <li><span class="k">describe</span>(<span class="s">'Guilherme'</span>, () =&gt; {</li>
+          <li>  <span class="k">it</span>(<span class="s">'encontra o bug antes do usuário'</span>)</li>
+          <li>  <span class="k">it</span>(<span class="s">'escreve casos de teste a partir do requisito'</span>)</li>
+          <li>  <span class="k">it</span>(<span class="s">'automatiza o que se repete'</span>)</li>
+          <li>  <span class="k">it</span>(<span class="s">'constrói a API e a tela que testa'</span>)</li>
+          <li>  <span class="k">it</span>(<span class="s">'explica tecnologia para qualquer público'</span>)</li>
+          <li>})</li>
+          <li> </li>
+          <li><span class="ok">  ✓</span> encontra o bug antes do usuário</li>
+          <li><span class="ok">  ✓</span> escreve casos de teste a partir do requisito</li>
+          <li><span class="ok">  ✓</span> automatiza o que se repete</li>
+          <li><span class="ok">  ✓</span> constrói a API e a tela que testa</li>
+          <li><span class="ok">  ✓</span> explica tecnologia para qualquer público</li>
+          <li> </li>
+          <li><span class="pass">  5 passing</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJETOS ===================== -->
+  <section class="section" id="projetos" data-glass="0.86 0.30 0.5 0.85" data-glass-m="1.04 0.10 0.55 0.5" aria-labelledby="t-projetos">
+    <div class="section__head" data-reveal>
+      <span class="label">(02)</span>
+      <h2 class="section__title" id="t-projetos">Projetos</h2>
+    </div>
+
+    <ul class="gallery" data-gallery data-glass="1.12 0.88 0.5 0.35" data-glass-m="1.1 0.5 0.5 0.3">
+
+      <li class="project" data-preview="astarte">
+        <button class="project__head" type="button" aria-expanded="false" aria-controls="p-astarte" data-cursor="abrir">
+          <span class="project__n">01</span>
+          <span class="project__title">Astarte Beauty</span>
+          <span class="project__kind">E-commerce full stack · QA · IA</span>
+          <span class="project__year">2026</span>
+          <span class="project__icon" aria-hidden="true"></span>
+        </button>
+        <div class="project__body" id="p-astarte">
+          <div class="project__inner">
+            <div class="project__content">
+              <div class="project__text">
+                <p class="project__context label">Laboratório de Engenharia de Software · FATEC</p>
+                <p>Plataforma de e-commerce de produtos de beleza construída a partir de um documento de requisitos e entregue em ciclos, cada um demonstrado por testes automatizados.</p>
+                <ul>
+                  <li>Compra de ponta a ponta: carrinho com reserva e expiração, cupons, pagamento com múltiplos cartões, endereços e ciclo de vida do pedido</li>
+                  <li>Pós-venda com solicitações de troca, cupom de troca e notificações</li>
+                  <li>Área administrativa: produtos, estoque, logs e análise de vendas por categoria (Recharts)</li>
+                  <li>Chatbot com IA (Gemini) somado a um modelo de recomendação próprio, treinado no backend com fatoração de matrizes e retreinado pelo feedback dos clientes</li>
+                  <li>A IA avalia o risco de cada pergunta (alergia, gravidez, mistura de químicos) e responde com alerta e alternativa segura</li>
+                </ul>
+                <ul class="tags">
+                  <li>Java 21</li><li>Spring Boot</li><li>Spring Security</li><li>JWT</li><li>PostgreSQL</li><li>JPA</li><li>Docker</li>
+                  <li>React</li><li>TypeScript</li><li>Vite</li><li>Recharts</li><li>Swagger</li><li>Cypress</li><li>Gemini API</li>
+                </ul>
+                <div class="project__links">
+                  <a class="arrow-link" href="https://github.com/guimri/astarte-beauty-front" target="_blank" rel="noopener">frontend</a>
+                  <a class="arrow-link" href="https://github.com/guimri/astartebeautyback" target="_blank" rel="noopener">backend</a>
+                </div>
+              </div>
+              <div class="project__aside">
+                <figure class="project__media" data-media></figure>
+                <div class="qa-box">
+                  <h4 class="label">Como foi testado</h4>
+                  <ul>
+                    <li>E2E em Cypress por módulo: <code>clientes</code>, <code>vendas</code>, <code>posvenda</code>, <code>analise</code></li>
+                    <li>Cenários derivados dos requisitos, um spec por funcionalidade nova</li>
+                    <li>Rastreabilidade RF/RN/RNF do documento até o código e o teste</li>
+                    <li>Oráculo em SQL: tasks do Cypress conferem no banco os números do gráfico</li>
+                    <li>Massa de dados gerada pelo fluxo real, por script idempotente</li>
+                    <li>API documentada com Swagger/OpenAPI</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="project" data-preview="chronos">
+        <button class="project__head" type="button" aria-expanded="false" aria-controls="p-chronos" data-cursor="abrir">
+          <span class="project__n">02</span>
+          <span class="project__title">Chronos Income</span>
+          <span class="project__kind">Horas e faturamento · Spring</span>
+          <span class="project__year">2026</span>
+          <span class="project__icon" aria-hidden="true"></span>
+        </button>
+        <div class="project__body" id="p-chronos">
+          <div class="project__inner">
+            <div class="project__content">
+              <div class="project__text">
+                <p class="project__context label">Engenharia de Software · FATEC · projeto em equipe, back-end meu</p>
+                <p>Plataforma para quem cobra por hora: o profissional cadastra clientes e projetos, cronometra o trabalho e transforma as horas em invoice. A equipe especificou o sistema em requisitos, regras de negócio e casos de uso; eu desenvolvi a API em Spring Boot a partir dessa documentação.</p>
+                <ul>
+                  <li>API REST de clientes, projetos, registro de horas, invoices e relatórios, com dados isolados por usuário</li>
+                  <li>Autenticação stateless com Spring Security e JWT; recuperação de senha por e-mail (SendGrid) com link que expira</li>
+                  <li>Temporizador com play, pause e stop: acumula só o tempo trabalhado, um registro ativo por vez e sem horários sobrepostos</li>
+                  <li>CNPJ validado pelos dígitos verificadores e EIN pelos prefixos reservados, para clientes no Brasil e no exterior</li>
+                  <li>Invoice com numeração sequencial, total de horas × valor/hora, status pendente, pago ou cancelado e download em PDF (iText)</li>
+                  <li>Cancelar um invoice libera as horas para nova cobrança; invoice pago não volta a pendente</li>
+                  <li>Imagem Docker em dois estágios e deploy no Railway</li>
+                </ul>
+                <ul class="tags">
+                  <li>Java 21</li><li>Spring Boot 3.5</li><li>Spring Security</li><li>JWT</li><li>Spring Data JPA</li><li>PostgreSQL</li><li>iText</li><li>SendGrid</li><li>Docker</li><li>Railway</li>
+                </ul>
+                <div class="project__links"><a class="arrow-link" href="https://github.com/guimri/chronos-income" target="_blank" rel="noopener">backend</a></div>
+              </div>
+              <div class="project__aside">
+                <figure class="project__media" data-media></figure>
+                <div class="qa-box">
+                  <h4 class="label">Como foi especificado</h4>
+                  <ul>
+                    <li>Documento de requisitos com 22 RFs e RNFs de desempenho, segurança, auditoria e backup</li>
+                    <li>Mais de 40 regras de negócio, cada uma com campos, máscaras e o que o sistema deve bloquear</li>
+                    <li>8 casos de uso com fluxo básico, fluxos alternativos e mensagens de erro</li>
+                    <li>Rastreabilidade: cada caso de uso aponta os RFs e as RNs que cobre, e o código cita a RN que cada validação implementa</li>
+                    <li>Regras escritas para virar teste: limites, formatos e cenários de erro explícitos</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="project" data-preview="bedrock">
+        <button class="project__head" type="button" aria-expanded="false" aria-controls="p-bedrock" data-cursor="abrir">
+          <span class="project__n">03</span>
+          <span class="project__title">Prompt Chaining</span>
+          <span class="project__kind">Amazon Bedrock · Step Functions</span>
+          <span class="project__year">DIO</span>
+          <span class="project__icon" aria-hidden="true"></span>
+        </button>
+        <div class="project__body" id="p-bedrock">
+          <div class="project__inner">
+            <div class="project__content">
+              <div class="project__text">
+                <p class="project__context label">Curso AWS · DIO</p>
+                <ul>
+                  <li>State machine que encadeia vários prompts a modelos de linguagem</li>
+                  <li>Controle de estado em loops iterativos com JSONata</li>
+                  <li>Orquestração de chamadas sequenciais a LLMs na nuvem</li>
+                </ul>
+                <ul class="tags"><li>AWS Step Functions</li><li>Amazon Bedrock</li><li>JSONata</li></ul>
+                <div class="project__links"><a class="arrow-link" href="https://github.com/guimri" target="_blank" rel="noopener">código</a></div>
+              </div>
+              <div class="project__aside"><figure class="project__media" data-media></figure></div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="project" data-preview="textract">
+        <button class="project__head" type="button" aria-expanded="false" aria-controls="p-textract" data-cursor="abrir">
+          <span class="project__n">04</span>
+          <span class="project__title">API Textract</span>
+          <span class="project__kind">OCR de documentos · Spring</span>
+          <span class="project__year">DIO</span>
+          <span class="project__icon" aria-hidden="true"></span>
+        </button>
+        <div class="project__body" id="p-textract">
+          <div class="project__inner">
+            <div class="project__content">
+              <div class="project__text">
+                <p class="project__context label">Bootcamp Nublify × DIO</p>
+                <ul>
+                  <li>API REST em Spring Boot que extrai texto de imagens de documentos via OCR</li>
+                  <li>Processamento automatizado de documentos com serviços AWS</li>
+                  <li>Projeto versionado e documentado</li>
+                </ul>
+                <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Amazon Textract</li><li>AWS</li></ul>
+                <div class="project__links"><a class="arrow-link" href="https://github.com/guimri" target="_blank" rel="noopener">código</a></div>
+              </div>
+              <div class="project__aside"><figure class="project__media" data-media></figure></div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="project" data-preview="db">
+        <button class="project__head" type="button" aria-expanded="false" aria-controls="p-db" data-cursor="abrir">
+          <span class="project__n">05</span>
+          <span class="project__title">Modelagem de Dados</span>
+          <span class="project__kind">DER · Oracle SQL</span>
+          <span class="project__year">FATEC</span>
+          <span class="project__icon" aria-hidden="true"></span>
+        </button>
+        <div class="project__body" id="p-db">
+          <div class="project__inner">
+            <div class="project__content">
+              <div class="project__text">
+                <p class="project__context label">Laboratório de Banco de Dados · FATEC</p>
+                <ul>
+                  <li>Modelagem relacional com diagramas entidade-relacionamento</li>
+                  <li>Implementação e testes no Oracle SQL Developer</li>
+                  <li>Restrições de integridade definidas e validadas</li>
+                </ul>
+                <ul class="tags"><li>SQL</li><li>Oracle</li><li>DER</li></ul>
+              </div>
+              <div class="project__aside"><figure class="project__media" data-media></figure></div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="project" data-preview="melhor-idade">
+        <button class="project__head" type="button" aria-expanded="false" aria-controls="p-melhor-idade" data-cursor="abrir">
+          <span class="project__n">06</span>
+          <span class="project__title">Melhor Idade</span>
+          <span class="project__kind">Extensão comunitária</span>
+          <span class="project__year">FATEC</span>
+          <span class="project__icon" aria-hidden="true"></span>
+        </button>
+        <div class="project__body" id="p-melhor-idade">
+          <div class="project__inner">
+            <div class="project__content">
+              <div class="project__text">
+                <p class="project__context label">Extensão comunitária · FATEC</p>
+                <ul>
+                  <li>Conceitos de hardware para o público idoso, com peças físicas como material didático</li>
+                  <li>Orientação sobre segurança digital e prevenção de golpes online</li>
+                  <li>Comunicação técnica adaptada ao público</li>
+                </ul>
+              </div>
+              <div class="project__aside"><figure class="project__media" data-media></figure></div>
+            </div>
+          </div>
+        </div>
+      </li>
+    </ul>
+
+    <figure class="gallery__preview" data-gallery-preview aria-hidden="true">
+      <div data-preview-slot></div>
+      <figcaption data-preview-caption></figcaption>
+    </figure>
+  </section>
+
+  <!-- ===================== EXPERIÊNCIA ===================== -->
+  <section class="section" id="experiencia" data-glass="0.11 0.72 0.55 0.9" data-glass-m="-0.06 0.88 0.6 0.5" aria-labelledby="t-exp">
+    <div class="section__head" data-reveal>
+      <span class="label">(03)</span>
+      <h2 class="section__title" id="t-exp">Experiência</h2>
+    </div>
+    <article class="job" data-reveal>
+      <div class="label">2025 – 2026</div>
+      <div>
+        <h3 class="job__role">Estagiário de Quality Assurance</h3>
+        <p class="label" style="margin:0">Mestres da Web</p>
+        <ul>
+          <li>Testes manuais funcionais e exploratórios com foco na experiência do usuário</li>
+          <li>Cenários e casos de teste a partir de requisitos funcionais e não funcionais</li>
+          <li>Registro e acompanhamento de bugs no Asana, com comunicação clara ao time</li>
+          <li>Validação de APIs REST com Postman, incluindo respostas do backend</li>
+          <li>Validação de correções e apoio ao time no ciclo ágil</li>
+          <li>Colaboração com o desenvolvimento para a melhoria contínua do produto</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===================== HABILIDADES ===================== -->
+  <section class="section" id="habilidades" data-glass="-0.05 0.30 0.5 0.5" data-glass-m="1.06 0.12 0.5 0.5" aria-labelledby="t-skills">
+    <div class="section__head" data-reveal>
+      <span class="label">(04)</span>
+      <h2 class="section__title" id="t-skills">Habilidades</h2>
+    </div>
+    <div class="skills" data-reveal-stagger>
+      <div>
+        <h3 class="label">QA & Testes</h3>
+        <ul><li>Testes funcionais</li><li>Testes exploratórios</li><li>Casos de teste</li><li>Testes de API</li><li>Cypress</li><li>Gestão de bugs</li><li>Scrum / Kanban</li></ul>
+      </div>
+      <div>
+        <h3 class="label">Backend</h3>
+        <ul><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>JWT</li><li>JPA</li><li>SQL</li><li>PHP · C (básico)</li></ul>
+      </div>
+      <div>
+        <h3 class="label">Frontend</h3>
+        <ul><li>React</li><li>TypeScript</li><li>Vite</li><li>HTML / CSS</li><li>Recharts</li></ul>
+      </div>
+      <div>
+        <h3 class="label">Ferramentas & Cloud</h3>
+        <ul><li>Postman</li><li>Asana</li><li>Git / GitHub</li><li>Docker</li><li>PostgreSQL</li><li>Oracle SQL Developer</li><li>Linux</li><li>AWS</li><li>Power BI</li></ul>
+      </div>
+      <div>
+        <h3 class="label">Desenvolvimento com IA</h3>
+        <ul><li>Par de programação</li><li>Revisão de cada mudança</li><li>Validação por testes</li></ul>
+      </div>
+    </div>
+    <p class="skills__note" data-reveal><span class="accent">✓</span> Uso IA como par de programação: eu defino a solução, reviso cada mudança e valido com testes antes de entregar.</p>
+  </section>
+
+  <!-- ===================== FORMAÇÃO ===================== -->
+  <section class="section" id="formacao" data-glass="0.12 0.95 0.45 0.55" data-glass-m="-0.06 0.90 0.5 0.5" aria-labelledby="t-edu">
+    <div class="section__head" data-reveal>
+      <span class="label">(05)</span>
+      <h2 class="section__title" id="t-edu">Formação</h2>
+    </div>
+    <div class="edu-grid">
+      <div data-reveal>
+        <ul class="edu">
+          <li><b>Análise e Desenvolvimento de Sistemas</b><span>FATEC Mogi das Cruzes · em andamento (5º semestre)</span></li>
+          <li><b>Mestrado em Ciências</b><span>Universidade de São Paulo (USP) · 2024</span></li>
+          <li><b>Bacharelado em Ciências Biológicas</b><span>Universidade Presbiteriana Mackenzie · 2021</span></li>
+        </ul>
+        <div class="langs"><span>Inglês C1 · TOEIC 805</span><span>Espanhol intermediário</span></div>
+      </div>
+      <div>
+        <h3 class="label" style="margin:0 0 14px">Certificações</h3>
+        <ul class="certs" data-reveal-stagger data-glass="0.17 0.80 0.5 0.75" data-glass-m="-0.08 0.6 0.5 0.4">
+          <li>Agentes de IA em Campo (AWS)<small>DIO · 2026</small></li>
+          <li>Primeiros Passos em IA e Cloud<small>Nublify × DIO · 2026</small></li>
+          <li>Prompt Design in Vertex AI<small>Google Cloud</small></li>
+          <li>Microsoft Power BI<small>Data Science Academy · 2026</small></li>
+          <li>CCNA: Introdução às Redes<small>Cisco · 2026</small></li>
+          <li>Introduction to Cybersecurity<small>Cisco · 2026</small></li>
+          <li>EF SET C1 Advanced<small>EF · 2026</small></li>
+          <li>AI Fundamentals with Capstone<small>IBM SkillsBuild · 2025</small></li>
+          <li>Artificial Intelligence Fundamentals<small>IBM SkillsBuild · 2025</small></li>
+          <li>IT Essentials<small>Cisco · 2025</small></li>
+          <li>Linux Unhatched<small>Cisco · 2025</small></li>
+          <li>TOEIC · 805 pontos<small>ETS · 2025</small></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee marquee--small" data-marquee data-speed="40" data-direction="right" aria-hidden="true">
+    <div class="marquee__track">
+      <div class="marquee__group">
+        <span>Aberto a oportunidades em QA e desenvolvimento</span><span class="sep">●</span>
+        <span>Testo como usuário, penso como desenvolvedor</span><span class="sep">●</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section class="contact" id="contato" data-glass="0.80 0.50 1.12 1" data-glass-m="0.80 0.56 0.6 0.9" aria-labelledby="t-contato">
+    <p class="label" data-reveal>(06) Contato</p>
+    <h2 class="contact__title" id="t-contato" data-reveal-stagger>
+      <span style="display:block">Vamos</span>
+      <span style="display:block" class="outline">conversar?</span>
+    </h2>
+    <a class="contact__mail link" href="mailto:guimribeiro@gmail.com" data-reveal>guimribeiro@gmail.com</a>
+    <div class="contact__row" data-reveal>
+      <a class="arrow-link" href="https://linkedin.com/in/guimri" target="_blank" rel="noopener">linkedin</a>
+      <a class="arrow-link" href="https://github.com/guimri" target="_blank" rel="noopener">github</a>
+      <a class="arrow-link" href="CV_GuilhermeMendesRibeiro.pdf" download>currículo (pdf)</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer label">
+  <span>Guilherme Mendes Ribeiro © 2026</span>
+  <span>HTML, CSS, JS e GLSL</span>
+  <a class="link" href="#topo">voltar ao topo ↑</a>
+</footer>
+
+<!-- ===================== PRÉVIAS DOS PROJETOS (SVG) ===================== -->
+<template id="preview-astarte">
+  <svg viewBox="0 0 320 220" fill="none" stroke="currentColor" stroke-width="1">
+    <rect x="24" y="24" width="82" height="116"/><rect x="119" y="24" width="82" height="116"/><rect x="214" y="24" width="82" height="116"/>
+    <rect x="53" y="58" width="24" height="58" rx="7"/><rect x="59" y="46" width="12" height="12"/>
+    <circle cx="160" cy="84" r="24"/><line x1="136" y1="84" x2="184" y2="84"/>
+    <path d="M243 50h24l-5 68h-14z"/><line x1="245" y1="64" x2="265" y2="64"/>
+    <line x1="24" y1="152" x2="80" y2="152"/><line x1="119" y1="152" x2="171" y2="152"/><line x1="214" y1="152" x2="262" y2="152"/>
+    <circle cx="29" cy="192" r="5" style="fill:var(--accent);stroke:none"/>
+    <text x="42" y="196" style="font:9.5px var(--font-mono);fill:currentColor;stroke:none">e2e › clientes · vendas · pós-venda · análise</text>
+  </svg>
+</template>
+
+<template id="preview-chronos">
+  <svg viewBox="0 0 320 220" fill="none" stroke="currentColor" stroke-width="1">
+    <circle cx="88" cy="92" r="54"/><rect x="81" y="26" width="14" height="10"/><line x1="88" y1="36" x2="88" y2="38"/>
+    <line x1="88" y1="44" x2="88" y2="52"/><line x1="136" y1="92" x2="128" y2="92"/><line x1="88" y1="140" x2="88" y2="132"/><line x1="40" y1="92" x2="48" y2="92"/>
+    <path d="M88 92V58" stroke-width="1.5"/><path d="M88 92l22 14" style="stroke:var(--accent)" stroke-width="2"/>
+    <circle cx="88" cy="92" r="3" style="fill:var(--accent);stroke:none"/>
+    <path d="M52 166v14l12-7z" style="fill:var(--accent);stroke:none"/>
+    <line x1="83" y1="166" x2="83" y2="180" stroke-width="2"/><line x1="90" y1="166" x2="90" y2="180" stroke-width="2"/>
+    <rect x="112" y="166" width="14" height="14"/>
+    <line x1="150" y1="92" x2="182" y2="92" stroke-dasharray="3 4"/><path d="M177 87l5 5-5 5"/>
+    <rect x="196" y="28" width="100" height="134"/>
+    <line x1="208" y1="44" x2="250" y2="44" stroke-width="2"/>
+    <line x1="208" y1="66" x2="284" y2="66"/><line x1="208" y1="80" x2="270" y2="80"/><line x1="208" y1="94" x2="278" y2="94"/><line x1="208" y1="108" x2="262" y2="108"/>
+    <line x1="208" y1="132" x2="284" y2="132"/>
+    <line x1="246" y1="146" x2="284" y2="146" style="stroke:var(--accent)" stroke-width="3"/>
+    <text x="40" y="208" style="font:10.5px var(--font-mono);fill:currentColor;stroke:none">horas × valor/hora → invoice</text>
+  </svg>
+</template>
+
+<template id="preview-bedrock">
+  <svg viewBox="0 0 320 220" fill="none" stroke="currentColor" stroke-width="1">
+    <circle cx="62" cy="112" r="26"/><circle cx="160" cy="112" r="26"/><circle cx="258" cy="112" r="26" style="fill:var(--accent);stroke:var(--accent)"/>
+    <line x1="88" y1="112" x2="134" y2="112"/><path d="M128 107l6 5-6 5"/>
+    <line x1="186" y1="112" x2="232" y2="112"/><path d="M226 107l6 5-6 5"/>
+    <path d="M250 86C240 40 178 40 168 86" stroke-dasharray="3 4"/><path d="M164 80l4 6 5-5"/>
+    <text x="54" y="116" style="font:11px var(--font-mono);fill:currentColor;stroke:none">p1</text>
+    <text x="152" y="116" style="font:11px var(--font-mono);fill:currentColor;stroke:none">p2</text>
+    <text x="250" y="116" style="font:11px var(--font-mono);fill:var(--bg);stroke:none">p3</text>
+    <text x="36" y="196" style="font:10.5px var(--font-mono);fill:currentColor;stroke:none">state machine · loop · LLM</text>
+  </svg>
+</template>
+
+<template id="preview-textract">
+  <svg viewBox="0 0 320 220" fill="none" stroke="currentColor" stroke-width="1">
+    <rect x="104" y="18" width="112" height="160"/>
+    <line x1="120" y1="42" x2="200" y2="42"/><line x1="120" y1="58" x2="186" y2="58"/><line x1="120" y1="74" x2="196" y2="74"/>
+    <line x1="120" y1="90" x2="172" y2="90"/><line x1="120" y1="122" x2="200" y2="122"/><line x1="120" y1="138" x2="180" y2="138"/><line x1="120" y1="154" x2="194" y2="154"/>
+    <line x1="88" y1="104" x2="232" y2="104" style="stroke:var(--accent)" stroke-width="2"/>
+    <path d="M92 10h-8v8M228 10h8v8M92 186h-8v-8M228 186h8v-8"/>
+    <text x="104" y="206" style="font:10.5px var(--font-mono);fill:currentColor;stroke:none">imagem → OCR → JSON</text>
+  </svg>
+</template>
+
+<template id="preview-db">
+  <svg viewBox="0 0 320 220" fill="none" stroke="currentColor" stroke-width="1">
+    <rect x="22" y="30" width="86" height="74"/><line x1="22" y1="50" x2="108" y2="50"/>
+    <rect x="212" y="30" width="86" height="74"/><line x1="212" y1="50" x2="298" y2="50"/>
+    <rect x="117" y="122" width="86" height="74"/><line x1="117" y1="142" x2="203" y2="142"/>
+    <line x1="34" y1="64" x2="84" y2="64"/><line x1="34" y1="78" x2="74" y2="78"/><line x1="34" y1="92" x2="90" y2="92"/>
+    <line x1="224" y1="64" x2="280" y2="64"/><line x1="224" y1="78" x2="262" y2="78"/>
+    <line x1="129" y1="156" x2="184" y2="156"/><line x1="129" y1="170" x2="170" y2="170"/><line x1="129" y1="184" x2="190" y2="184"/>
+    <path d="M65 104v40h52"/><path d="M255 104v40h-52"/><path d="M111 138l6 6-6 6M209 138l-6 6 6 6"/>
+    <circle cx="160" cy="40" r="6" style="fill:var(--accent);stroke:none"/>
+    <text x="134" y="68" style="font:10.5px var(--font-mono);fill:currentColor;stroke:none">1 : N</text>
+  </svg>
+</template>
+
+<template id="preview-melhor-idade">
+  <svg viewBox="0 0 320 220" fill="none" stroke="currentColor" stroke-width="1">
+    <rect x="110" y="50" width="100" height="100"/><rect x="134" y="74" width="52" height="52"/>
+    <path d="M126 50v-16M146 50v-16M166 50v-16M186 50v-16M126 150v16M146 150v16M166 150v16M186 150v16M110 70h-16M110 90h-16M110 110h-16M110 130h-16M210 70h16M210 90h16M210 110h16M210 130h16"/>
+    <path d="M160 86l14 5v9c0 8-6 13-14 16-8-3-14-8-14-16v-9z" style="fill:var(--accent);stroke:var(--accent)"/>
+    <text x="70" y="202" style="font:10.5px var(--font-mono);fill:currentColor;stroke:none">hardware · segurança digital</text>
+  </svg>
+</template>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+/* =========================================================
+   marquee.css · texto em movimento horizontal (decorativo)
+   Marcação: .marquee[data-marquee][data-speed][data-direction]
+               > .marquee__track > .marquee__group
+   O JS duplica o grupo até preencher a faixa.
+   ========================================================= */
+.marquee {
+  overflow: hidden; border-block: 1px solid var(--line);
+  padding: 14px 0; user-select: none;
+}
+.marquee__track { display: flex; width: max-content; }
+.marquee__group {
+  display: flex; align-items: center; gap: 34px; padding-right: 34px;
+  font: 500 clamp(22px, 3.4vw, 46px)/1 var(--display); letter-spacing: -.02em;
+  white-space: nowrap;
+}
+.marquee__group .sep { color: var(--accent); font-size: .55em; }
+.marquee__group .outline { color: transparent; -webkit-text-stroke: 1px var(--ink); }
+.marquee--small .marquee__group { font: 400 13px/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; gap: 22px; padding-right: 22px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .marquee.is-running .marquee__track {
+    animation: marquee var(--marquee-duration, 30s) linear infinite;
+  }
+  .marquee.is-running[data-direction="right"] .marquee__track { animation-direction: reverse; }
+  .marquee:hover .marquee__track { animation-play-state: paused; }
+}
+@keyframes marquee { to { transform: translate3d(calc(-1 * var(--marquee-shift, 50%)), 0, 0); } }

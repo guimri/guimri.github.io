@@ -1,0 +1,38 @@
+/* =========================================================
+   cursor.css · cursor personalizado (só em mouse/trackpad)
+   O JS adiciona html.has-cursor; sem JS fica o cursor nativo.
+   ========================================================= */
+html.has-cursor, html.has-cursor * { cursor: none !important; }
+
+.cursor, .cursor-ring {
+  position: fixed; left: 0; top: 0; z-index: 90; pointer-events: none;
+  border-radius: 50%;
+  will-change: transform;
+}
+.cursor {
+  width: 6px; height: 6px; margin: -3px 0 0 -3px;
+  background: var(--accent);
+}
+.cursor-ring {
+  width: 34px; height: 34px; margin: -17px 0 0 -17px;
+  border: 1px solid var(--ink);
+  display: grid; place-items: center;
+  transition: width var(--t-fast) var(--ease), height var(--t-fast) var(--ease),
+              margin var(--t-fast) var(--ease), background-color var(--t-fast),
+              border-color var(--t-fast), opacity var(--t-fast);
+}
+.cursor-ring__label {
+  font: 500 11px var(--font-mono); letter-spacing: .06em; text-transform: uppercase;
+  color: var(--bg); opacity: 0; transition: opacity var(--t-fast);
+}
+
+/* sobre links e botões: o anel cresce */
+.cursor-ring.is-link { width: 56px; height: 56px; margin: -28px 0 0 -28px; border-color: var(--accent); }
+/* com rótulo (data-cursor="..."): vira um disco sólido com texto */
+.cursor-ring.has-label {
+  width: 82px; height: 82px; margin: -41px 0 0 -41px;
+  background: var(--ink); border-color: var(--ink);
+}
+.cursor-ring.has-label .cursor-ring__label { opacity: 1; }
+.cursor-ring.is-down { width: 26px; height: 26px; margin: -13px 0 0 -13px; }
+.cursor.is-hidden, .cursor-ring.is-hidden { opacity: 0; }

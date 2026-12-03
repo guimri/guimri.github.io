@@ -1,0 +1,27 @@
+/* =========================================================
+   spec.css · bloco "perfil.cy.ts" (resumo em forma de teste)
+   e selo giratório "all tests passing"
+   ========================================================= */
+.spec {
+  background: var(--code-bg); color: var(--code-ink);
+  padding: 22px 24px; font: 13.5px/1.8 var(--font-mono);
+  overflow-x: auto; border-radius: 2px;
+}
+.spec__bar { display: flex; justify-content: space-between; color: var(--code-muted); font-size: 12px; margin-bottom: 14px; }
+.spec__lines { margin: 0; padding: 0; list-style: none; }
+.spec__lines li { white-space: pre; }
+.spec .k { color: #a6b4ff; }
+.spec .s { color: #e9c98f; }
+.spec .ok, .spec .pass { color: #3dfc8f; }
+.spec .dim { color: var(--code-muted); }
+
+/* selo giratório */
+.badge { color: var(--ink); }
+.badge text { font: 500 9px var(--font-mono); text-transform: uppercase; fill: currentColor; }
+.badge__ring { transform-origin: 50% 50%; }
+.badge__core { fill: var(--accent); }
+@media (prefers-reduced-motion: no-preference) {
+  .badge__ring { animation: spin 18s linear infinite; }
+  .badge:hover .badge__ring { animation-duration: 5s; }
+}
+@keyframes spin { to { transform: rotate(360deg); } }

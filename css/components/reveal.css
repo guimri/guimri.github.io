@@ -1,0 +1,25 @@
+/* =========================================================
+   reveal.css · animações de entrada na rolagem
+   [data-reveal]           o próprio elemento entra
+   [data-reveal-stagger]   os filhos entram em sequência
+   Só esconde quando o JS está ativo (html.js) e o usuário
+   não pediu redução de movimento.
+   ========================================================= */
+@media (prefers-reduced-motion: no-preference) {
+  html.js [data-reveal],
+  html.js [data-reveal-stagger] > * {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+    transition: opacity .9s var(--ease), transform .9s var(--ease);
+    transition-delay: calc(var(--i, 0) * 70ms);
+  }
+  html.js [data-reveal="fade"] { transform: none; }
+  html.js [data-reveal="clip"] {
+    clip-path: inset(0 0 100% 0); transform: translate3d(0, 12px, 0);
+    transition-property: clip-path, opacity, transform;
+  }
+  html.js [data-reveal].is-visible,
+  html.js [data-reveal-stagger].is-visible > * {
+    opacity: 1; transform: none; clip-path: inset(0 0 0 0);
+  }
+}
