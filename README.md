@@ -2,7 +2,7 @@
 
 Portfólio pessoal: **https://guimri.github.io**
 
-Site estático feito à mão, sem framework, build ou bibliotecas: HTML, CSS, JavaScript e um shader GLSL
+Site estático, sem framework, build ou bibliotecas: HTML, CSS, JavaScript e um shader GLSL
 (objeto de vidro renderizado em WebGL por raymarching).
 
 ## Rodar localmente
